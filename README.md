@@ -64,15 +64,15 @@ I'm a passionate developer focused on creating innovative technological solution
 
 ## 🏆 Featured Projects
 
-### 🔥 [Main Project Name]
+### 🔥 BoricuaCoder.API.CoreSetup
 
-**Description:** Enterprise system built with .NET 8 and Azure Services
+**Description:** A lightweight library that simplifies ASP.NET Core API setup with pre-configured JWT Bearer authentication and Swagger/OpenAPI documentation with OAuth2 support for Keycloak (or any OpenID Connect provider).
 
-- 🛠️ **Tech Stack:** C#, .NET 8, Azure SQL, Azure Functions
-- ⭐ **Features:** Clean architecture, CQRS patterns, microservices
-- 🌐 **[View Demo](https://your-demo.com)** | 📂 **[Repository](https://github.com/nemesis312/project)**
+- 🛠️ **Tech Stack:** C#, .NET 10, Keycloak,Swagger
+- ⭐ **Features:** This package eliminates boilerplate code when setting up new ASP.NET Core APIs. Instead of manually configuring JWT authentication and Swagger with OAuth security schemes, you can configure everything via appsettings.json with just two lines of code.
+- 🌐 **[View Demo](https://www.nuget.org/packages/BoricuaCoder.API.CoreSetup)** | 📂 **[Repository](https://github.com/nemesis312/BoricuaCoder.API.CoreSetup)**
 
-### 💡 [Modern Web Application]
+<!-- ### 💡 [Modern Web Application]
 
 **Description:** SPA developed with React and TypeScript
 
@@ -86,15 +86,14 @@ I'm a passionate developer focused on creating innovative technological solution
 
 - 🛠️ **Tech Stack:** .NET, Docker, Kubernetes, Azure DevOps
 - ⭐ **Features:** Auto-scaling, monitoring, observability
-- 📂 **[Repository](https://github.com/nemesis312/project)**
+- 📂 **[Repository](https://github.com/nemesis312/project)** -->
 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 
-- [Implementing Clean Architecture with .NET 8](https://blog.boricuacoder.dev/clean-architecture-dotnet)
-- [Microservices on Azure: Complete Guide](https://blog.boricuacoder.dev/microservices-azure)
-- [CQRS Patterns with MediatR](https://blog.boricuacoder.dev/cqrs-mediatr)
+- [Object-Oriented Programming](https://blog.boricuacoder.dev/blog/oop1-post/)
+- [Object-Oriented Programming done wrong](https://blog.boricuacoder.dev/blog/oop2/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌍 Let's Connect

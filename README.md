@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Principal Engineer;Cloud+Computing+Specialist;.NET+and+Azure+Enthusiast;Always+Learning+New+Technologies)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Principal+Engineer;Cloud+Computing+Specialist;.NET+and+Azure+Enthusiast;Always+Learning+New+Technologies)
   
 </div>
 
@@ -95,9 +95,9 @@ I'm a passionate developer focused on creating innovative technological solution
 
 <!-- BLOG-POST-LIST:START -->
 
-- [Implementing Clean Architecture with .NET 8](https://blog.boricuacoder.dev//clean-architecture-dotnet)
-- [Microservices on Azure: Complete Guide](https://blog.boricuacoder.dev//microservices-azure)
-- [CQRS Patterns with MediatR](https://blog.boricuacoder.dev//cqrs-mediatr)
+- [Implementing Clean Architecture with .NET 8](https://blog.boricuacoder.dev/clean-architecture-dotnet)
+- [Microservices on Azure: Complete Guide](https://blog.boricuacoder.dev/microservices-azure)
+- [CQRS Patterns with MediatR](https://blog.boricuacoder.dev/cqrs-mediatr)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌍 Let's Connect
@@ -107,7 +107,7 @@ I'm a passionate developer focused on creating innovative technological solution
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lestherruiz/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/BoricuaCoder)
 [![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://blog.boricuacoder.dev/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/c/your-channel)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@BoricuaCoder)
 
 </div>
 

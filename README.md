@@ -72,6 +72,9 @@ I'm a passionate developer focused on creating innovative technological solution
 - ⭐ **Features:** This package eliminates boilerplate code when setting up new ASP.NET Core APIs. Instead of manually configuring JWT authentication and Swagger with OAuth security schemes, you can configure everything via appsettings.json with just two lines of code.
 - 🌐 **[View Demo](https://www.nuget.org/packages/BoricuaCoder.API.CoreSetup)** | 📂 **[Repository](https://github.com/nemesis312/BoricuaCoder.API.CoreSetup)**
 
+[![CI](https://github.com/nemesis312/BoricuaCoder.API.CoreSetup/actions/workflows/ci.yml/badge.svg)](https://github.com/nemesis312/BoricuaCoder.API.CoreSetup/actions/workflows/ci.yml)
+![NuGet](https://img.shields.io/nuget/dt/BoricuaCoder.API.CoreSetup?logo=nuget)
+
 <!-- ### 💡 [Modern Web Application]
 
 **Description:** SPA developed with React and TypeScript
